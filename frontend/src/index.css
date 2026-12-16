@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400&display=swap');
+
+:root {
+  --primary-color: #121212; /* Deep Charcoal */
+  --secondary-color: #C5A059; /* Antique Muted Gold */
+  --text-dark: #F9F6F0; /* Warm Off-White / Ivory */
+  --text-light: #A8A8A8; /* Elegant Grey */
+  --bg-pure: #0D0D0D;
+  --bg-soft: #18181A;
+  --border-color: rgba(197, 160, 89, 0.3);
+  
+  --font-heading: 'Bodoni Moda', 'Cormorant Garamond', 'Playfair Display', serif;
+  --font-editorial: 'Bodoni Moda', 'Cinzel', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  
+  --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-hover: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--primary-color);
+  color: var(--text-dark);
+  line-height: 1.6;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-dark);
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--secondary-color);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+}
+
+/* Base Layout */
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 4rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+}
+
+/* Premium High-Fashion Buttons */
+.btn-primary {
+  background-color: transparent;
+  color: var(--text-dark);
+  padding: 16px 40px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  transition: var(--transition);
+  display: inline-block;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--text-dark);
+  color: var(--primary-color);
+  border-color: var(--text-dark);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--secondary-color);
+  padding: 16px 40px;
+  font-weight: 300;
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  border: 1px solid var(--secondary-color);
+  transition: var(--transition);
+  display: inline-block;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+  letter-spacing: 4px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-light);
+  margin-bottom: 4rem;
+  font-size: 0.95rem;
+  font-weight: 300;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* Form Overhaul */
+input, textarea, select {
+  font-family: var(--font-body);
+  width: 100%;
+  padding: 16px 0;
+  background: transparent;
+  color: var(--text-dark);
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  margin-bottom: 1.5rem;
+  outline: none;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  transition: var(--transition);
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 200;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-bottom-color: var(--secondary-color);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
